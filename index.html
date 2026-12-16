@@ -16,7 +16,7 @@
 
 <body>
 
-    <header class="relative flex items-center justify-between px-6 py-4 bg-white shadow-md  ">
+    <header class="relative flex items-center justify-between px-6 py-4 bg-white shadow-md ">
 
         <!-- Logo -->
         <div class="flex items-center gap-2">
@@ -89,7 +89,7 @@
                 </div>
 
                 <!-- Grand titre -->
-                <div class="flex flex-col gap-4 lg:gap-7">
+                <div class="flex flex-col gap-4 lg:gap-7 ">
 
                     <h1 class="text-5xl text-blue-950 font-semibold leading-none tracking-tight font-serif">
                         <span class="block">Avocat à</span>
@@ -151,7 +151,7 @@
 
         </section>
 
-        <section class="px-2 flex flex-col items-center gap-4 mt-4 ">
+        <section class="px-2 flex flex-col items-center gap-4 mt-[2rem] ">
 
             <div class="flex items-center gap-3">
                 <span class="w-9 h-[2px] bg-[#B99A5B]"></span>
@@ -163,202 +163,178 @@
                 <span class="w-9 h-[2px] bg-[#B99A5B]"></span>
             </div>
 
-            <p class="text-[1rem] lg:text-[1.3rem] text-blue-950 font-bold font-serif">Une expertise juridique dédiée à votre défense</p>
+            <p class="text-[1rem] lg:text-[1.3rem] text-blue-950 font-bold font-serif">Une expertise juridique dédiée à
+                votre défense
+            </p>
 
-            <div class="flex flex-wrap gap-8 w-full justify-center">
+            <style>
+                .items-juridique {
+                    font-size: 45px;
+                }
 
-                <style>
-                    .items-juridique {
-                        font-size: 45px;
-                    }
+                .array-items {
+                    color: white;
+                    font-size: 19px;
+                }
+            </style>
 
-                    .array-items {
-                        color: white;
-                        font-size: 19px;
-                    }
-                </style>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full px-4">
 
-                <div
-                    class="border border-gray-300 shadow-lg w-[12rem] lg:w-[20rem] lg:h-[10.3rem] rounded-lg py-2 px-2 flex flex-col justify-between">
+                <!-- Carte 1 -->
+                <article class="flex flex-col gap-3 p-4 border border-gray-300 rounded-lg shadow-lg">
+                    <h3 class="font-bold text-[1.2rem]">Droit de la famille</h3>
 
-                    <h1 class="font-bold text-[1.2rem] ">Droit de la famille</h1>
+                    <div class="flex items-center justify-between gap-3">
+                        <p class="leading-tight">Divorce, garde d'enfants, succession et procédures de séparation.</p>
+                        <span class="material-symbols-outlined items-juridique">family_restroom</span>
+                    </div>
 
-                    <div class="flex items-center" <p class="leading-tight">Divorce,garde d'enfants, <br> succession et
-                        procédures de séparation.</p>
+                    <a href=""
+                        class="mt-auto w-fit flex  gap-2 px-5 py-1 rounded-full bg-[#172554] text-white text-[0.8rem]">
+                        Découvrez-nous
+                        <span class="material-symbols-outlined array-items">arrow_right_alt</span>
+                    </a>
+                </article>
 
-                        <span class="material-symbols-outlined items-juridique">
-                            family_restroom
-                        </span>
+                <!-- Carte 2 -->
+                <article class="flex flex-col gap-3 p-4 border border-gray-300 rounded-lg shadow-lg">
+
+                    <h3 class="font-bold text-[1.2rem]">Droit pénal</h3>
+
+                    <div class="flex items-center justify-between gap-3">
+
+                        <p class="leading-tight">Assistance devant les tribunaux, garde à vue et défense des victimes ou
+                            prévenus.
+                        </p>
+
+                        <span class="material-symbols-outlined items-juridique">gavel</span>
 
                     </div>
 
-                    <div
-                        class="flex flex-row items-center gap-2 mt-3 py-1 justify-center rounded-[2rem] lg:w-[11rem] w-[8rem] bg-[#172554]">
+                    <a href=""
+                        class="mt-auto w-fit flex  gap-2 px-5 py-1 rounded-full bg-[#172554] text-white text-[0.8rem]">
+                        Découvrez-nous
+                        <span class="material-symbols-outlined array-items">arrow_right_alt</span>
+                    </a>
 
-                        <a href="" class="text-white text-[0.8rem]">Découvrez-nous</a>
+                </article>
 
-                        <span class="material-symbols-outlined array-items">
-                            arrow_right_alt
-                        </span>
+                <!-- Carte 3 -->
+                <article class="flex flex-col gap-3 p-4 border border-gray-300 rounded-lg shadow-lg">
 
-                    </div>
+                    <h3 class="font-bold text-[1.2rem]">Droit du travail</h3>
 
+                    <div class="flex items-center justify-between gap-3">
 
-                </div>
+                        <p class="leading-tight">Contentieux prud'homaux, licenciements abusifs et ruptures
+                            conventionnelles.
+                        </p>
 
-                <div
-                    class="border border-gray-300 shadow-lg w-[12rem] lg:w-[20rem] lg:h-[10.3rem] rounded-lg py-2 px-2 flex flex-col justify-between">
-
-                    <h1 class="font-bold text-[1.2rem] ">Droit pénal</h1>
-
-                    <div class="flex items-center" <p class="leading-tight">Assistance devant les tribunaux, <br> garde
-                        à vue et défense des victimes ou prévenus</p>
-
-                        <span class="material-symbols-outlined items-juridique">
-                            gavel
-                        </span>
+                        <span class="material-symbols-outlined items-juridique">business_center</span>
 
                     </div>
 
-                    <div
-                        class="flex flex-row items-center gap-2 mt-3 py-1 justify-center rounded-[2rem] lg:w-[11rem] w-[8rem] bg-[#172554]">
+                    <a href=""
+                        class="mt-auto w-fit  flex  gap-2 px-5 py-1 rounded-full bg-[#172554] text-white text-[0.8rem]">
+                        Découvrez-nous
 
-                        <a href="" class="text-white text-[0.8rem]">Découvrez-nous</a>
+                        <span class="material-symbols-outlined array-items">arrow_right_alt</span>
+                    </a>
 
-                        <span class="material-symbols-outlined array-items">
-                            arrow_right_alt
-                        </span>
+                </article>
 
+                <!-- Carte 4 -->
+                <article class="flex flex-col gap-3 p-4 border border-gray-300 rounded-lg shadow-lg">
+
+                    <h3 class="font-bold text-[1.2rem]">Droit des affaires</h3>
+
+                    <div class="flex items-center justify-between gap-3">
+
+                        <p class="leading-tight">
+                            Conseil aux entreprises, rédaction de contrats et litiges commerciaux.
+                        </p>
+                        
+                        <span class="material-symbols-outlined items-juridique">apartment</span>
                     </div>
 
-
-                </div>
-
-                <div
-                    class="border border-gray-300 shadow-lg w-[12rem] lg:w-[20rem] lg:h-[10.3rem] rounded-lg py-2 px-2 flex flex-col justify-between ">
-
-                    <h1 class="font-bold text-[1.2rem] ">Droit du travail</h1>
-
-                    <div class="flex items-center" <p class="leading-tight">Contentieux prud'homaux , <br> licenciement
-                        abusifs et ruptures conventionnelles</p>
-
-                        <span class="material-symbols-outlined items-juridique">
-                            business_center
-                        </span>
-
-                    </div>
-
-                    <div
-                        class="flex flex-row items-center gap-2 mt-3 py-1 justify-center rounded-[2rem] lg:w-[11rem] w-[8rem] bg-[#172554]">
-
-                        <a href="" class="text-white text-[0.8rem]">Découvrez-nous</a>
-
-                        <span class="material-symbols-outlined array-items">
-                            arrow_right_alt
-                        </span>
-
-                    </div>
-
-
-                </div>
-
-                <div
-                    class="border border-gray-300 shadow-lg w-[12rem] lg:w-[20rem] lg:h-[10.3rem] rounded-lg py-2 px-2 flex flex-col justify-between">
-
-                    <h1 class="font-bold text-[1.2rem] ">Droit des affaires</h1>
-
-                    <div class="flex items-center" <p class="leading-tight">Conseil aux entreprises, <br> rédaction de
-                        contrats et litiges commerciaux.</p>
-
-                        <span class="material-symbols-outlined items-juridique">
-                            apartment
-                        </span>
-
-                    </div>
-
-                    <div
-                        class="flex flex-row items-center gap-2 mt-3 py-1 justify-center rounded-[2rem] lg:w-[11rem] w-[8rem] bg-[#172554] md:mt-[2.20rem] lg:mt-3 ">
-
-                        <a href="" class="text-white text-[0.8rem]">Découvrez-nous</a>
-
-                        <span class="material-symbols-outlined array-items">
-                            arrow_right_alt
-                        </span>
-
-                    </div>
-
-
-                </div>
+                    <a href=""
+                        class="mt-auto w-fit flex gap-2 px-5 py-1 rounded-full bg-[#172554] text-white text-[0.8rem]">
+                        Découvrez-nous
+                        <span class="material-symbols-outlined array-items">arrow_right_alt</span>
+                    </a>
+                </article>
 
             </div>
 
         </section>
 
-        <section>
+        <section class="flex flex-col lg:flex-row md:flex-row px-7 w-full justify-center items-center md:items-start mt-[3.5rem]  lg:justify-between md:justify-between">
 
-            <div>
-                <h2>
+            <div class="flex flex-col gap-3 md:w-[15rem] lg:w-[25rem] bg-slate-50">
+                <h2 class="text-[1.5rem] font-serif">
                     A propos du cabinet
                 </h2>
 
-                <p>Fondé à Perpignan, le cabinet met son expérience et sa rigueur au service des particuliers et des
+                <p class="">Fondé à Perpignan, le cabinet met son expérience et sa rigueur au service des particuliers et des
                     professionnels.</p>
                 <p>Nous vous accompagnement avec écoute et détermination, qu'il s'agisse de vous conseiller en amont ou
                     de vous représenter avec force devant les juridictions.</p>
                 <p>Notre priorité : bâtir une relation de confiance et vous offrir une stratégie juridique sur mesure.
                 </p>
 
+                <a href="" class=" w-fit border border-blue-950 bg-blue-950 rounded-[.8rem] px-3 py-1 text-white mt-3">
+                    Prendre rendez-vous
+                </a>
+
             </div>
 
-            <div class="bg-black">
+            <img src="img/462f197_2022-09-30t181327z-500189636-rc2prw9si4c3-rtrmadp-3-usa-court-jackson.avif" alt="" srcset="" class="w-[35%] h-[35%] hidden md:block rounded-3xl ">
 
-            </div>
+                
 
 
-            <div class="flex flex-col">
-                <h3>
+            <div class="flex flex-col w-[19rem]  gap-2">
+                <h3 class="text-[1.5rem] font-serif">
                     Notre engagement
                 </h3>
 
-                <div>
+                <div class="bg-purple-50 flex flex-col gap-8 pl-10 py-6 rounded-3xl">
 
                     <style>
-
                         .next-items-juridique {
                             font-size: 42px;
                             color: gold;
 
-                            @media (max-width: 768px){
+                            @media (max-width: 768px) {
                                 font-size: 30px;
                             }
 
                         }
-
                     </style>
 
-                    <div class="flex flex-row items-center gap-8 ">
-                        <span class="material-symbols-outlined next-items-juridique ">balance</span>
+                    <div class="flex flex-row items-center gap-2">
+                        <span class="material-symbols-outlined next-items-juridique">balance</span>
                         <div class="leading-tight">
-                            <p class="font-semibold md:text-[1.2rem] ">100%</p>
-                            <p class="md:text-[1.1rem]">Engagement et écoute</p>
+                            <p class="font-bold md:text-[1rem]">100%</p>
+                            <p class="md:text-[.9rem]">Engagement et écoute</p>
                         </div>
 
                     </div>
 
-                    <div>
+                    <div class="flex flex-row items-center gap-2">
                         <span class="material-symbols-outlined next-items-juridique">star</span>
-                        <div> 
-                            <p>+ de 10 ans</p>
-                            <p>D'expérience au barreau</p>
+                        <div class="leading-tight">
+                            <p class="font-bold md:text-[1rem] ">+ de 10 ans</p>
+                            <p class="md:text-[.9rem]">D'expérience au barreau</p>
                         </div>
 
                     </div>
 
-                    <div>
+                    <div class="flex flex-row items-center gap-2">
                         <span class="material-symbols-outlined next-items-juridique ">schedule</span>
-                        <div>
-                            <p>Disponibilité</p>
-                            <p>Réactivité et suivi personnalisé</p>
+                        <div  class="leading-tight">
+                            <p class="font-bold md:text-[1rem] ">Disponibilité</p>
+                            <p class="md:text-[.9rem]">Réactivité et suivi personnalisé</p>
                         </div>
 
                     </div>
